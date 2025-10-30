@@ -1,0 +1,57 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+html, body{ 
+width: 100%;
+height: 100%;
+background-color: #a50606;
+
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+
+.Box {
+    width: 90%;
+    height: 80%;
+    background-color: #ff0000;
+    box-shadow: 0 0 20px black;
+    border-radius: 20px;
+    display: flex;
+}
+
+.left {
+    padding: 20px;
+    width: 40%;
+    height: 100%;
+}
+
+.left {
+    background-image: url(/ATIVIDADES/Formulario_aluno/Cadastre-se\ no\ Formulário\ do\ Aluno!!!.png);
+    background-repeat: no-repeat;
+    background-position: center ;
+    background-size: cover;
+
+    background-color: #fff;
+
+    border-radius: 10px;
+}
+
+.right {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+form {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
