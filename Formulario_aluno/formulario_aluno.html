@@ -18,54 +18,65 @@
             <form action="" method="">
                 <input type="text" name="nome" id="nome" placeholder="Nome Completo" required>
 
-                <input type="number" name="Idade" id="Idade" placeholder="Informe sua idade" required>
+                <input type="number" name="Idade" id="idade" placeholder="Informe sua idade" required>
 
                 <input type="email" name="E-mail" id="email" placeholder="Informe seu email" required>
 
                 <input type="password" name="Senha" id="password" placeholder="Senha" required>
 
-                <input type="radio" name="sexo" id="feminino" value="F">
-                <label for="feminino"> Feminino </label>
-                <input type="radio" name="sexo" id="masculino" value="M">
-                <label for="masculino"> Masculino </label>
-
-                <select name="estado" id="estado">
-                    <option value="" disabled selected>Selecione um estado</option>
-                    <option value="AC">Acre</option>
-                    <option value="AL">Alagoas</option>
-                    <option value="AP">Amapá</option>
-                    <option value="AM">Amazonas</option>
-                    <option value="BA">Bahia</option>
-                    <option value="CE">Ceará</option>
-                    <option value="DF">Distrito Federal</option>
-                    <option value="ES">Espírito Santo</option>
-                    <option value="GO">Goiás</option>
-                    <option value="MA">Maranhão</option>
-                    <option value="MT">Mato Grosso</option>
-                    <option value="MS">Mato Grosso do Sul</option>
-                    <option value="MG">Minas Gerais</option>
-                    <option value="PA">Pará</option>
-                    <option value="PB">Paraíba</option>
-                    <option value="PR">Paraná</option>
-                    <option value="PE">Pernambuco</option>
-                    <option value="PI">Piauí</option>
-                    <option value="RJ">Rio de Janeiro</option>
-                    <option value="RN">Rio Grande do Norte</option>
-                    <option value="RS">Rio Grande do Sul</option>
-                    <option value="RO">Rondônia</option>
-                    <option value="RR">Roraima</option>
-                    <option value="SC">Santa Catarina</option>
-                    <option value="SP">São Paulo</option>
-                    <option value="SE">Sergipe</option>
-                    <option value="TO">Tocantins</option>
-                  </select>
-
-                <input type="checkbox" name="terms" id="terms ">
-                <p>I agree to the <a href="#">Terms & Conditions</a></p>
+                <input type="tel" name="telefone" id="telefone" placeholder="telefone" required>
 
 
-                <!-- <input type="submit" value=""-->
-                 <button class="button"> Create account</button>
+                <div class="oneline">
+                    <input type="radio" name="sexo" id="feminino" value="F" required>
+                    <label for="feminino"> Feminino </label>
+                    <input type="radio" name="sexo" id="masculino" value="M" required>
+                    <label for="masculino"> Masculino </label>
+                </div>
+                
+                <div class="twoline">
+                        <select name="estado" id="estado" required>
+                            <option value="" disabled selected>Selecione um estado</option>
+                            <option value="AC">Acre</option>
+                            <option value="AL">Alagoas</option>
+                            <option value="AP">Amapá</option>
+                            <option value="AM">Amazonas</option>
+                            <option value="BA">Bahia</option>
+                            <option value="CE">Ceará</option>
+                            <option value="DF">Distrito Federal</option>
+                            <option value="ES">Espírito Santo</option>
+                            <option value="GO">Goiás</option>
+                            <option value="MA">Maranhão</option>
+                            <option value="MT">Mato Grosso</option>
+                            <option value="MS">Mato Grosso do Sul</option>
+                            <option value="MG">Minas Gerais</option>
+                            <option value="PA">Pará</option>
+                            <option value="PB">Paraíba</option>
+                            <option value="PR">Paraná</option>
+                            <option value="PE">Pernambuco</option>
+                            <option value="PI">Piauí</option>
+                            <option value="RJ">Rio de Janeiro</option>
+                            <option value="RN">Rio Grande do Norte</option>
+                            <option value="RS">Rio Grande do Sul</option>
+                            <option value="RO">Rondônia</option>
+                            <option value="RR">Roraima</option>
+                            <option value="SC">Santa Catarina</option>
+                            <option value="SP">São Paulo</option>
+                            <option value="SE">Sergipe</option>
+                            <option value="TO">Tocantins</option>
+                        </select>
+                </div>
+
+                
+                 <div class="terms">       
+                        <input type="checkbox" name="terms" id="terms ">
+                        <p>I agree to the <a href="#">Terms & Conditions</a></p>
+                 </div>
+
+
+                    <!-- <input type="submit" value=""-->
+                        <button class="button"> Create account</button>
+        
             </form>
 
         </div>

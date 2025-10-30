@@ -17,8 +17,8 @@ align-items: center;
 }
 
 .Box {
-    width: 90%;
-    height: 80%;
+    width: 75%;
+    height: 70%;
     background-color: #ff0000;
     box-shadow: 0 0 20px black;
     border-radius: 20px;
@@ -36,17 +36,28 @@ align-items: center;
     background-repeat: no-repeat;
     background-position: center ;
     background-size: cover;
-
     background-color: #fff;
-
     border-radius: 10px;
 }
+
+
+.left
+, .right {
+    width: 40%;
+    height: 100%;
+    padding: 20px;
+}
+
 
 .right {
 
     display: flex;
     flex-direction: column;
     justify-content: center;
+    padding-left: 10px;
+    padding: 20px;
+    width: 60%;
+    height: 100%;
 }
 
 form {
@@ -54,4 +65,32 @@ form {
     gap: 20px;
     flex-wrap: wrap;
     margin-top: 30px;
+    
+}
+
+form input {
+    padding: 20px;
+}
+
+form #nome,
+form #email,
+form #idade,
+form #password {
+    width: calc(50% - 10px);
+}
+
+form #telefone {
+    width: 100%;
+}
+
+button {
+    justify-content: center;
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+}
+
+.twoline {
+    width: 50%;
+    justify-content: right;
 }
